@@ -1,0 +1,21 @@
+/* Remove Tailwind imports and add Bootstrap */
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+/* Custom styles */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2; /* Add this line */
+  -webkit-box-orient: vertical;
+  box-orient: vertical; /* Add this line for compatibility */
+  overflow: hidden;
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3; /* Add this line */
+  -webkit-box-orient: vertical;
+  box-orient: vertical; /* Add this line for compatibility */
+  overflow: hidden;
+}
